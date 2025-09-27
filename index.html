@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Carousel</title>
+    <style>
+        body{
+            background-color: #deb878;
+        }
+        h1{
+            text-align: center;
+            text-decoration: underline;
+            text-transform: capitalize;
+        }
+        .carousel-container{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 300px; /*Adjust based on your image height */
+        }
+
+            /*hide all slides by default*/
+            .myslides {
+                display: none;
+                max-height: 100%; /*Ensure images fit within container*/
+                max-width: 100%;
+            } 
+
+    </style>
+</head>
+<body>
+    <h1>my favorite players</h1>
+        <div class="carousel-container">
+            <img class="myslides" src="1.jpg" alt="Image 1">
+            <img class="myslides" src="2.jpg" alt="Image 2">
+            <img class="myslides" src="3.jpg" alt="Image 3">
+            <img class="myslides" src="4.webp" alt="Image 4">
+            <img class="myslides" src="5.jpg" alt="Image 5">
+        </div>
+
+        <script src="script.js">
+
+        </script>
+</body>
+</html>
